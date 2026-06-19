@@ -1,0 +1,14 @@
+# 密钥
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+
+# 生成的样图
+images/
+*.png
+*.jpeg
+*.jpg
+*.webp
+!docs/**/*.png
